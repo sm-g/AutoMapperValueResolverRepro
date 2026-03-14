@@ -9,7 +9,7 @@
     <None Remove="ExecutionPlan.txt" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="AutoMapper" Version="8.1.1" />
+    <PackageReference Include="AutoMapper" Version="16.1.1" />
     <PackageReference Include="FluentAssertions" Version="5.7.0" />
   </ItemGroup>
 </Project>
